@@ -1,5 +1,7 @@
 # Interview Preparation Assistant
 
+[![CI](https://github.com/Mohammad-Aakhil/Interview-Preparation-Assistant-/actions/workflows/ci.yml/badge.svg)](https://github.com/Mohammad-Aakhil/Interview-Preparation-Assistant-/actions/workflows/ci.yml)
+
 A web app that helps job seekers prepare for interviews. You describe your profile (resume text, target role, experience level and skills) and the app generates tailored interview questions with suggested answers, runs a mock interview with feedback on each answer, and gives preparation tips. Sessions are saved per user so you can review them later.
 
 Built as an MCA final-year project.
