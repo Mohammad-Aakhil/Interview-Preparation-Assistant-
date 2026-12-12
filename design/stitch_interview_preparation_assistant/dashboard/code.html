@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>InterviewPrep AI - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#4f46e5",
+                        "inverse-on-surface": "#eff1f3",
+                        "background": "#f7f9fb",
+                        "primary": "#3525cd",
+                        "on-secondary-fixed-variant": "#413f82",
+                        "tertiary-fixed": "#ffdbcc",
+                        "secondary-fixed": "#e2dfff",
+                        "secondary-fixed-dim": "#c3c0ff",
+                        "secondary": "#58579b",
+                        "primary-fixed": "#e2dfff",
+                        "on-surface": "#191c1e",
+                        "surface-variant": "#e0e3e5",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "surface-bright": "#f7f9fb",
+                        "surface-container-low": "#f2f4f6",
+                        "on-primary-fixed": "#0f0069",
+                        "outline": "#777587",
+                        "on-primary-container": "#dad7ff",
+                        "on-background": "#191c1e",
+                        "surface-dim": "#d8dadc",
+                        "outline-variant": "#c7c4d8",
+                        "on-secondary-fixed": "#140f54",
+                        "surface-tint": "#4d44e3",
+                        "surface-container-highest": "#e0e3e5",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e6e8ea",
+                        "surface-container": "#eceef0",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-primary-fixed-variant": "#3323cc",
+                        "on-secondary-container": "#454386",
+                        "inverse-surface": "#2d3133",
+                        "secondary-container": "#b6b4ff",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c3c0ff",
+                        "surface": "#f7f9fb",
+                        "on-tertiary-container": "#ffd2be",
+                        "tertiary": "#7e3000",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#351000",
+                        "tertiary-container": "#a44100",
+                        "on-surface-variant": "#464555"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f7f9fb; color: #191c1e; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .primary-gradient { background: linear-gradient(135deg, #3525cd 0%, #4f46e5 100%); }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(20px); }
+    </style>
+</head>
+<body class="bg-surface">
+<!-- SideNavBar (Authority: JSON & Design System) -->
+<aside class="h-screen w-64 fixed left-0 top-0 bg-slate-100 dark:bg-slate-900 border-r border-slate-200/50 dark:border-slate-800/50 flex flex-col gap-2 p-4 z-40">
+<div class="mb-8 px-4 py-6">
+<h1 class="text-lg font-black text-indigo-700 dark:text-indigo-300">The Cognitive Atelier</h1>
+<p class="text-xs text-on-surface-variant tracking-wider font-medium opacity-70 uppercase">Guided Sanctuary</p>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<!-- Active Tab: Dashboard -->
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-indigo-600 dark:text-indigo-400 rounded-lg shadow-sm font-bold active:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-sm font-sans tracking-wide">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all active:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-sm font-sans tracking-wide">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all active:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="text-sm font-sans tracking-wide">Questions</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 transition-all active:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="text-sm font-sans tracking-wide">Mock Interview</span>
+</a>
+</nav>
+<div class="mt-auto border-t border-outline-variant/10 pt-4 flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-200/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="text-sm">Help</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:text-indigo-500 hover:bg-slate-200/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="text-sm">Logout</span>
+</a>
+</div>
+</aside>
+<main class="ml-64 min-h-screen">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-6 w-full h-16 sticky top-0 z-50 bg-slate-50 dark:bg-slate-950 border-b border-slate-200/50 dark:border-slate-800/50 shadow-sm dark:shadow-none font-sans antialiased text-sm">
+<div class="flex items-center gap-4">
+<span class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">InterviewPrep AI</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden ml-2 ring-2 ring-indigo-100">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Portrait of a young professional user avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMxNGk7LqgW7bZcoU-8QGdhkc_5OCn0rUl3rmRD8MUFrwrQV99ha0vS6HE66mxebnZ5QA0q-BjaDVOwC_yDXtK8-datd94e_LvWeVZonoG820c8DhrAAGwbpStcWQowYrovogcVne3MXccRVqk3QD_Dqnt68hNkKaNXep9mIuFfZXAAEC4RMXHDpHC-ARBYuJzI3qlu8X_l44XjHnjmHJ2Ez3njpGtYijHFk6uqT_1rfxzsMrMnMDLw4-MsjJ-w5R8kg8Z6iPM5dE"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<section class="p-12 max-w-7xl mx-auto">
+<!-- Welcome Heading -->
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface mb-2">Welcome back, Alex</h2>
+<p class="text-on-surface-variant font-medium opacity-80">Ready for your next breakthrough? Let's refine your presence.</p>
+</div>
+<button class="primary-gradient text-on-primary px-8 py-3 rounded-lg font-bold shadow-lg hover:shadow-indigo-500/20 active:scale-95 transition-all duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add_circle">add_circle</span>
+                    Start New Session
+                </button>
+</div>
+<!-- Bento Stats Row -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+<div class="bg-surface-container-lowest p-8 rounded-xl border-none shadow-[0_8px_40px_-12px_rgba(25,28,30,0.06)] group hover:translate-y-[-4px] transition-all duration-300">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary-fixed rounded-lg" data-icon="psychology">psychology</span>
+<span class="text-xs font-bold text-tertiary tracking-widest uppercase">+12% vs last week</span>
+</div>
+<p class="text-on-surface-variant text-sm font-semibold tracking-wider uppercase mb-1">Questions Generated</p>
+<h3 class="text-3xl font-black text-on-surface tracking-tighter">1,284</h3>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border-none shadow-[0_8px_40px_-12px_rgba(25,28,30,0.06)] group hover:translate-y-[-4px] transition-all duration-300">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary-fixed rounded-lg" data-icon="model_training">model_training</span>
+<span class="text-xs font-bold text-indigo-400 tracking-widest uppercase">Target: 50</span>
+</div>
+<p class="text-on-surface-variant text-sm font-semibold tracking-wider uppercase mb-1">Mock Sessions</p>
+<h3 class="text-3xl font-black text-on-surface tracking-tighter">42</h3>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl border-none shadow-[0_8px_40px_-12px_rgba(25,28,30,0.06)] group hover:translate-y-[-4px] transition-all duration-300">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary p-2 bg-primary-fixed rounded-lg" data-icon="bolt">bolt</span>
+<span class="text-xs font-bold text-indigo-400 tracking-widest uppercase">92nd Percentile</span>
+</div>
+<p class="text-on-surface-variant text-sm font-semibold tracking-wider uppercase mb-1">Avg Score</p>
+<h3 class="text-3xl font-black text-on-surface tracking-tighter">88%</h3>
+</div>
+</div>
+<!-- Dashboard Body: Split Focus Layout -->
+<div class="flex flex-col lg:flex-row gap-8">
+<!-- Left Content: Recent Sessions -->
+<div class="w-full lg:w-3/5">
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-[0_8px_40px_-12px_rgba(25,28,30,0.06)]">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold text-on-surface">Recent Sessions</h3>
+<button class="text-sm font-bold text-primary hover:underline transition-all">View Analytics</button>
+</div>
+<div class="space-y-2">
+<!-- Session Item -->
+<div class="flex items-center justify-between p-4 rounded-lg hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="work">work</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Senior Product Designer</h4>
+<p class="text-sm text-on-surface-variant">Oct 24, 2023 • Google</p>
+</div>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-indigo-600 px-3 py-1 bg-primary-fixed rounded-full">12 Questions</span>
+<p class="text-xs text-on-surface-variant mt-1 font-medium">Score: 92%</p>
+</div>
+</div>
+<!-- Session Item -->
+<div class="flex items-center justify-between p-4 rounded-lg hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="code">code</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Frontend Engineer</h4>
+<p class="text-sm text-on-surface-variant">Oct 21, 2023 • Meta</p>
+</div>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-indigo-600 px-3 py-1 bg-primary-fixed rounded-full">8 Questions</span>
+<p class="text-xs text-on-surface-variant mt-1 font-medium">Score: 84%</p>
+</div>
+</div>
+<!-- Session Item -->
+<div class="flex items-center justify-between p-4 rounded-lg hover:bg-surface-container-low transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="leaderboard">leaderboard</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Data Analyst</h4>
+<p class="text-sm text-on-surface-variant">Oct 18, 2023 • Netflix</p>
+</div>
+</div>
+<div class="text-right">
+<span class="text-xs font-bold text-indigo-600 px-3 py-1 bg-primary-fixed rounded-full">15 Questions</span>
+<p class="text-xs text-on-surface-variant mt-1 font-medium">Score: 78%</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Content: AI Insights & Next Steps -->
+<div class="w-full lg:w-2/5 flex flex-col gap-8">
+<div class="bg-surface-container-low rounded-xl p-8 border border-outline-variant/10">
+<h3 class="text-sm font-black tracking-widest uppercase text-indigo-600 mb-4">AI Coaching Insight</h3>
+<p class="text-lg font-medium text-on-surface leading-snug mb-6">"You've shown significant improvement in your 'Behavioral Response' scores. Focus next on 'Technical Precision' for System Design."</p>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-4/5"></div>
+</div>
+<p class="text-xs font-bold text-on-surface-variant mt-3 uppercase tracking-tighter">Behavioral mastery: 80%</p>
+</div>
+<div class="glass-card p-8 rounded-xl border border-white/40 shadow-xl relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-xl font-bold text-on-surface mb-2">Ready to Level Up?</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Book a live feedback session with a dedicated AI avatar to simulate real-time pressure.</p>
+<button class="w-full py-3 bg-on-surface text-surface-container-lowest font-bold rounded-lg transition-transform active:scale-95">Upgrade to Pro</button>
+</div>
+<!-- Abstract decorative element -->
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-primary-container/20 rounded-full blur-3xl"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</body></html>

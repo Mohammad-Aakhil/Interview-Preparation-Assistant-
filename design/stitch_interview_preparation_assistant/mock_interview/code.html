@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mock Interview | InterviewPrep AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "on-secondary": "#ffffff",
+              "primary-container": "#4f46e5",
+              "inverse-on-surface": "#eff1f3",
+              "background": "#f7f9fb",
+              "primary": "#3525cd",
+              "on-secondary-fixed-variant": "#413f82",
+              "tertiary-fixed": "#ffdbcc",
+              "secondary-fixed": "#e2dfff",
+              "secondary-fixed-dim": "#c3c0ff",
+              "secondary": "#58579b",
+              "primary-fixed": "#e2dfff",
+              "on-surface": "#191c1e",
+              "surface-variant": "#e0e3e5",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#c3c0ff",
+              "surface-bright": "#f7f9fb",
+              "surface-container-low": "#f2f4f6",
+              "on-primary-fixed": "#0f0069",
+              "outline": "#777587",
+              "on-primary-container": "#dad7ff",
+              "on-background": "#191c1e",
+              "surface-dim": "#d8dadc",
+              "outline-variant": "#c7c4d8",
+              "on-secondary-fixed": "#140f54",
+              "surface-tint": "#4d44e3",
+              "surface-container-highest": "#e0e3e5",
+              "error-container": "#ffdad6",
+              "surface-container-high": "#e6e8ea",
+              "surface-container": "#eceef0",
+              "error": "#ba1a1a",
+              "tertiary-fixed-dim": "#ffb695",
+              "on-tertiary-fixed-variant": "#7b2f00",
+              "on-primary-fixed-variant": "#3323cc",
+              "on-secondary-container": "#454386",
+              "inverse-surface": "#2d3133",
+              "secondary-container": "#b6b4ff",
+              "on-tertiary": "#ffffff",
+              "inverse-primary": "#c3c0ff",
+              "surface": "#f7f9fb",
+              "on-tertiary-container": "#ffd2be",
+              "tertiary": "#7e3000",
+              "on-error": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed": "#351000",
+              "tertiary-container": "#a44100",
+              "on-surface-variant": "#464555"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex">
+<!-- SideNavBar (The Anchor) -->
+<aside class="hidden md:flex flex-col gap-2 p-4 w-64 h-screen fixed left-0 top-0 bg-slate-100 border-r border-slate-200/50 z-50">
+<div class="flex items-center gap-3 px-4 py-6">
+<div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" data-icon="school">school</span>
+</div>
+<div>
+<h2 class="text-lg font-black text-indigo-700 leading-tight">The Cognitive Atelier</h2>
+<p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold">Guided Sanctuary</p>
+</div>
+</div>
+<nav class="flex-1 flex flex-col gap-2 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-all active:translate-x-1 duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-medium text-sm tracking-wide">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-all active:translate-x-1 duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-medium text-sm tracking-wide">Profile</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 hover:text-indigo-500 hover:bg-slate-200/50 transition-all active:translate-x-1 duration-200 rounded-lg" href="#">
+<span class="material-symbols-outlined" data-icon="quiz">quiz</span>
+<span class="font-medium text-sm tracking-wide">Questions</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white text-indigo-600 rounded-lg shadow-sm font-bold active:translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="video_chat">video_chat</span>
+<span class="font-medium text-sm tracking-wide">Mock Interview</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-slate-200/50 flex flex-col gap-2">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary py-3 rounded-lg font-bold text-sm shadow-lg shadow-indigo-200/50 mb-4 transition-transform active:scale-95">
+                New Session
+            </button>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-indigo-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="text-sm">Help</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-slate-500 hover:text-indigo-500 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="text-sm">Logout</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="flex justify-between items-center px-6 h-16 w-full sticky top-0 z-40 bg-slate-50 border-b border-slate-200/50 shadow-sm">
+<div class="flex items-center gap-4">
+<span class="md:hidden material-symbols-outlined text-slate-600" data-icon="menu">menu</span>
+<h1 class="text-xl font-bold tracking-tight text-slate-900">Mock Interview</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex items-center gap-2 px-4 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-bold text-xs uppercase tracking-wider">
+<span class="material-symbols-outlined text-sm" data-icon="timer">timer</span>
+                    14:52 REMAINING
+                </button>
+<div class="flex items-center gap-2 text-slate-500">
+<span class="material-symbols-outlined p-2 hover:bg-slate-100 rounded-full transition-colors cursor-pointer" data-icon="notifications">notifications</span>
+<span class="material-symbols-outlined p-2 hover:bg-slate-100 rounded-full transition-colors cursor-pointer" data-icon="settings">settings</span>
+</div>
+<button class="bg-error text-on-error px-4 py-2 rounded font-bold text-xs uppercase tracking-widest transition-all active:scale-95">
+                    End Session
+                </button>
+</div>
+</header>
+<!-- Split Layout Content -->
+<div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+<!-- Left: Deep Work (60%) -->
+<section class="flex-1 bg-surface-container-lowest flex flex-col relative">
+<!-- Chat Feed -->
+<div class="flex-1 overflow-y-auto p-6 md:p-12 space-y-8 no-scrollbar">
+<!-- AI Message -->
+<div class="flex gap-4 max-w-2xl">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-indigo-600" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-low p-5 rounded-tr-xl rounded-bl-xl rounded-br-xl text-on-surface leading-relaxed text-md">
+                                Hello! I'll be your interviewer today. We're going to focus on a Senior Product Design role. To start off, could you tell me about a time you had to defend a design decision to a difficult stakeholder?
+                            </div>
+<span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest px-1">Interviewer • 10:02 AM</span>
+</div>
+</div>
+<!-- User Message -->
+<div class="flex flex-row-reverse gap-4 max-w-2xl ml-auto">
+<div class="w-10 h-10 rounded-full overflow-hidden flex-shrink-0">
+<img alt="User avatar" class="w-full h-full object-cover" data-alt="Professional headshot of a person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0R_judxUoNrRuTT8fD3dutgEsOicbZJ5uL7Do-UUFVJMoasCvzilHy2eFUzSbv9uzXFMWF6Av8YXF6Q1GuS9qFeEanBQUSSQvTsqNqMWJ0tKXcZpMVU-zOcUrtckxvfRfQcgWXhXOve9OtEyjuOUMcExL4vxz1So233TVf7ymhJFs4NQX9iBHvA36WaLmBGNRyPmh-GJDbiZ0L89MWDS9TIj_c89huiu5U3gCuxcurWPYG-f4vJaoaXD84LJ4-RrvsUsSxPp7e1s"/>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="bg-primary text-on-primary p-5 rounded-tl-xl rounded-bl-xl rounded-br-xl leading-relaxed text-md shadow-lg shadow-indigo-100">
+                                Certainly. In my last role at TechCorp, I was leading the redesign of our core checkout flow. One of the VP-level stakeholders was adamant about adding more promotional banners during the process, which our data suggested would hurt conversion...
+                            </div>
+<span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest px-1">You • 10:05 AM</span>
+</div>
+</div>
+<!-- AI Message (Feedback Loop) -->
+<div class="flex gap-4 max-w-2xl">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-indigo-600" data-icon="smart_toy">smart_toy</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-low p-5 rounded-tr-xl rounded-bl-xl rounded-br-xl text-on-surface leading-relaxed text-md">
+                                That's a great start. You mentioned "data suggested"—could you be more specific about what metrics you were looking at and how you presented that evidence to change their mind?
+                            </div>
+<span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest px-1">Interviewer • 10:06 AM</span>
+</div>
+</div>
+</div>
+<!-- Input Area (Fixed at bottom of left panel) -->
+<div class="p-6 bg-surface-container-lowest border-t border-slate-100">
+<div class="max-w-3xl mx-auto flex items-end gap-4 bg-surface-container-highest p-2 rounded-xl focus-within:bg-white focus-within:shadow-xl transition-all duration-300">
+<textarea class="flex-1 bg-transparent border-none focus:ring-0 text-on-surface min-h-[60px] max-h-40 py-3 px-4 resize-none placeholder-slate-400" placeholder="Type your response here..." rows="1"></textarea>
+<div class="flex items-center gap-2 p-2">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+<button class="bg-primary text-on-primary p-3 rounded-lg flex items-center justify-center transition-transform active:scale-90 shadow-md">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Right: Live Coaching & AI Hints (40%) -->
+<aside class="w-full lg:w-[400px] bg-surface-container-low p-6 flex flex-col gap-8 overflow-y-auto no-scrollbar border-l border-slate-200/30">
+<!-- Live Coaching Card -->
+<div class="space-y-4">
+<h3 class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Live Coaching</h3>
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm space-y-4 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1 h-full bg-primary"></div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+<div class="space-y-1">
+<p class="text-sm font-bold text-on-surface">Try the STAR method</p>
+<p class="text-xs text-on-surface-variant leading-relaxed">Your current answer is strong on the 'Action', but remember to briefly state the 'Result' (the metrics improved).</p>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Sentiment Bento -->
+<div class="space-y-4">
+<h3 class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Analysis</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2">
+<span class="text-[10px] font-bold text-on-surface-variant">CONFIDENCE</span>
+<div class="text-2xl font-black text-indigo-600 tracking-tighter">84%</div>
+<div class="w-full h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="w-[84%] h-full bg-primary"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm flex flex-col gap-2">
+<span class="text-[10px] font-bold text-on-surface-variant">CLARITY</span>
+<div class="text-2xl font-black text-indigo-600 tracking-tighter">High</div>
+<div class="flex gap-1">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<div class="w-2 h-2 rounded-full bg-surface-container-high"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Critique Section -->
+<div class="space-y-4">
+<h3 class="text-[10px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Critique</h3>
+<div class="bg-tertiary-fixed p-6 rounded-xl space-y-3">
+<div class="flex items-center gap-2 text-on-tertiary-fixed-variant font-bold text-sm">
+<span class="material-symbols-outlined text-sm" data-icon="warning">warning</span>
+                            Watch your filler words
+                        </div>
+<p class="text-xs text-on-tertiary-fixed-variant/80 leading-relaxed">
+                            You've used "you know" 3 times in the last 2 minutes. Try pausing instead of using filler words to sound more authoritative.
+                        </p>
+</div>
+</div>
+<!-- Career Path / Context -->
+<div class="mt-auto p-4 bg-primary-fixed rounded-xl border border-primary/10">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="business_center">business_center</span>
+</div>
+<div>
+<p class="text-[10px] font-bold text-on-primary-fixed-variant uppercase tracking-tighter">Targeting</p>
+<p class="text-sm font-bold text-on-primary-fixed">Google • Senior Designer</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Modal: Session Summary (Hidden by default, shown for structure) -->
+<div class="fixed inset-0 z-[100] bg-surface-dim/40 backdrop-blur-sm flex items-center justify-center p-6 hidden">
+<div class="bg-white w-full max-w-lg rounded-2xl shadow-2xl p-8 space-y-8">
+<div class="text-center space-y-2">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="check_circle">check_circle</span>
+</div>
+<h2 class="text-3xl font-black text-on-surface tracking-tight">Interview Complete</h2>
+<p class="text-on-surface-variant">Great effort today! Here is your preliminary feedback.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 bg-surface-container-low rounded-xl text-center">
+<p class="text-[10px] font-bold uppercase text-slate-500 mb-1">Overall Score</p>
+<p class="text-4xl font-black text-primary">8.4<span class="text-sm font-medium text-slate-400">/10</span></p>
+</div>
+<div class="p-6 bg-surface-container-low rounded-xl text-center">
+<p class="text-[10px] font-bold uppercase text-slate-500 mb-1">Duration</p>
+<p class="text-4xl font-black text-primary">15<span class="text-sm font-medium text-slate-400">min</span></p>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="text-sm font-bold text-on-surface">Key Strengths</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold rounded-full">Articulate</span>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold rounded-full">Data-Driven</span>
+<span class="px-3 py-1 bg-secondary-fixed text-on-secondary-fixed text-xs font-bold rounded-full">Conflict Resolution</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="flex-1 px-6 py-3 rounded-lg border border-slate-200 font-bold text-slate-600 hover:bg-slate-50 transition-colors">Review Transcript</button>
+<button class="flex-1 px-6 py-3 rounded-lg bg-primary text-on-primary font-bold shadow-lg shadow-indigo-200">View Full Analysis</button>
+</div>
+</div>
+</div>
+</body></html>
